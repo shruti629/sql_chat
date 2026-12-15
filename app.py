@@ -83,7 +83,7 @@ agent = create_sql_agent(
     agent_type="zero-shot-react-description"
 )
 
-if 'message' not in st.session_state or st.sidebar.button("clear message"):
+if 'messages' not in st.session_state or st.sidebar.button("clear message"):
     st.session_state['messages']=[{"role":"Assistant","content":"How can I help you ?"}]
 
     for msg in st.session_state['messages']:
