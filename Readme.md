@@ -186,14 +186,6 @@ Through this project, I explored:
 - Integrating Groq API with Qwen.
 - Developing interactive AI applications using Streamlit.
 
-##  Future Improvements
-
-- Add support for more database systems.
-- Improve SQL query validation and error handling.
-- Add database schema visualization.
-- Implement authentication and role-based access.
-- Add query execution history.
-- Improve response accuracy and conversational memory.
 
 ##  Author
 
