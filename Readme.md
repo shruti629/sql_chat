@@ -1,10 +1,10 @@
-# 🤖 SQL Chatbot – Chat with Your Database Using LangChain
+#  SQL Chatbot – Chat with Your Database Using LangChain
 
 An AI-powered SQL Chatbot that allows users to interact with databases using natural language instead of writing SQL queries manually.
 
 Built using **LangChain, Groq (Qwen), Streamlit, SQLite, and MySQL**, this project uses an AI-powered SQL Agent to understand user questions, generate SQL queries, execute them, and return meaningful responses.
 
-## 🚀 Project Overview
+##  Project Overview
 
 Working with databases often requires knowledge of SQL. This project simplifies database interaction by allowing users to ask questions in plain English.
 
@@ -22,7 +22,7 @@ Show me all employees.
 
 The SQL Agent understands the question, interacts with the connected database, and provides the result.
 
-## ✨ Features
+##  Features
 
 - **Natural Language to SQL:** Ask database-related questions in simple English.
 - **AI-Powered SQL Agent:** Uses LangChain's `create_sql_agent` to generate and execute SQL queries.
@@ -33,7 +33,7 @@ The SQL Agent understands the question, interacts with the connected database, a
 - **Conversation History:** Maintains chat messages during the session.
 - **Clear Chat:** Reset the conversation using the sidebar option.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -47,7 +47,7 @@ The SQL Agent understands the question, interacts with the connected database, a
 | SQLAlchemy | Database connectivity |
 | Python-dotenv | Environment variable management |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 sql_chat/
@@ -61,7 +61,7 @@ sql_chat/
 └── .gitignore          # Git ignored files
 ```
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -110,7 +110,7 @@ streamlit run app.py
 
 The application will open in your browser.
 
-## 💬 How to Use
+##  How to Use
 
 1. Launch the Streamlit application.
 2. Select your preferred database from the sidebar.
@@ -119,7 +119,7 @@ The application will open in your browser.
 5. Start asking questions in natural language.
 6. The SQL Agent processes your question and returns the database response.
 
-## 🧠 How It Works
+##  How It Works
 
 ```text
        User Question
@@ -153,7 +153,7 @@ The application will open in your browser.
        Streamlit UI
 ```
 
-## 📌 Example Questions
+##  Example Questions
 
 You can ask questions such as:
 
@@ -166,7 +166,7 @@ You can ask questions such as:
 
 *The questions depend on the tables and columns available in your connected database.*
 
-## 🔐 Security Considerations
+##  Security Considerations
 
 - Never upload API keys or database passwords to GitHub.
 - Use environment variables for sensitive credentials.
@@ -174,7 +174,7 @@ You can ask questions such as:
 - Avoid granting unrestricted write or administrative access to an AI agent.
 - Validate generated SQL queries before executing them in production.
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 Through this project, I explored:
 
@@ -186,7 +186,7 @@ Through this project, I explored:
 - Integrating Groq API with Qwen.
 - Developing interactive AI applications using Streamlit.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Add support for more database systems.
 - Improve SQL query validation and error handling.
@@ -195,7 +195,7 @@ Through this project, I explored:
 - Add query execution history.
 - Improve response accuracy and conversational memory.
 
-## 👩‍💻 Author
+##  Author
 
 **Shruti Kumari**
 
